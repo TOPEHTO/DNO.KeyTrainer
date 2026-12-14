@@ -1,5 +1,7 @@
 # DNO.KeyTrainer
 
+[Скачать установочный RPM](https://github.com/TOPEHTO/DNO.KeyTrainer/raw/refs/heads/main/releases/0.2.1/dno-keytrainer-0.2.1-1.noarch.rpm) · [Файлы выпуска](releases/0.2.1) · [Шаблон CSV](docs/class-template.csv)
+
 Автономный клавиатурный тренажёр для Linux. Выпуск 0.2.1 содержит нативный русскоязычный интерфейс Qt Widgets, курсы печати, локальные профили и школьные задания. Рабочее имя пакета — dno-keytrainer.
 
 ## Установка

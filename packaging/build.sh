@@ -11,7 +11,7 @@ trap 'rm -rf "$work"' EXIT
 mkdir -p "$out" "$work/SOURCES"
 epoch=${SOURCE_DATE_EPOCH:-1796428800}
 export SOURCE_DATE_EPOCH="$epoch"
-tar --exclude=./dist --exclude=./.git --exclude=__pycache__ --exclude='*.pyc' \
+tar --exclude=./dist --exclude=./releases --exclude=./.git --exclude=__pycache__ --exclude='*.pyc' \
     --mode=u+rwX,go+rX --sort=name --mtime="@$epoch" --owner=0 --group=0 --numeric-owner \
     --transform="s,^\\.,$name," -cf - . | gzip -n > "$work/SOURCES/$name.tar.gz"
 cp packaging/dno-keytrainer.spec "$work/"
