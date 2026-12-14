@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=DNO.KeyTrainer
+GenericName=Клавиатурный тренажёр
+Comment=Обучение слепой десятипальцевой печати
+Exec=dno-keytrainer
+Icon=dno-keytrainer
+Terminal=false
+Categories=Education;Qt;

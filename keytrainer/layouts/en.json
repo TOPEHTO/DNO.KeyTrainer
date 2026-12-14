@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "Английская · QWERTY",
+  "rows": [
+    "`1234567890-=",
+    "qwertyuiop[]\\",
+    "asdfghjkl;'",
+    "zxcvbnm,./"
+  ],
+  "shift": [
+    "~!@#$%^&*()_+",
+    "QWERTYUIOP{}|",
+    "ASDFGHJKL:\"",
+    "ZXCVBNM<>?"
+  ]
+}

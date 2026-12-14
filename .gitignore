@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+*.keyclass
+*.sqlite3
+*.db
+classroom_host_rsa
+.env
